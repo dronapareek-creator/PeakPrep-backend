@@ -9,7 +9,7 @@ import interviewRouter from "./routes/interview.routes.js";
 const app = express();          //initate the server 
 
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: "https://peak-prep-frontend-lbpk.vercel.app",
   credentials: true
 }))
 
